@@ -1,0 +1,326 @@
+.news {
+    width: 100%;
+    height: 50px;
+    overflow: hidden;
+    background: #d61900;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ticker {
+    white-space: nowrap;
+}
+
+.ticker span {
+    font-size: 30px;
+    font-weight: 400;
+    color: #fff;
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll-left 50s linear infinite;
+}
+
+@keyframes scroll-left{
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.boxshow {
+    background: linear-gradient(230deg, #d5d4d4, #919090, #a9aaa9, #515150, #3c3c3a);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.combo {
+    font-size: 40px;
+    font-weight: bolder;
+    margin: 8px;
+}
+
+.boo {
+    font-size: 26px;
+    font-weight: 400;
+    margin: 5px;
+}
+
+.thepackage {
+    display: flex;
+    flex-direction: column;
+    border-top: 3px solid #000;
+    border-bottom: 3px solid #000;
+    width: 900px;
+    height: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.lnav {
+    width: 900px;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    background-color: #8f858a;
+    align-items: center;
+}
+
+.llogo {
+    background-color: #eadee2;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90px;
+    height: 90px;
+    margin: 10px;
+    border-radius: 50%;
+}
+
+.lbtn {
+    background-color: #665c60;
+    font-size: 30px;
+    font-weight: bold;
+    height: 40px;
+    width: 420px;
+    margin: 10px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-left: 0;
+}
+
+.lb {
+    margin: 10px;
+}
+
+.lname {
+    background-color: #665c60;
+    margin: 10px;
+    height: 40px;
+    font-size: 30px;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 340px;
+    color: whitesmoke;
+    margin-right: 0;
+}
+
+.lhome {
+    width: 900px;
+    height: 300px;
+    background-color: #afb2a9;
+    margin-top: 20px;
+}
+
+.lservice {
+    width: 900px;
+    height: auto;
+    background-color: #828a7f;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.ls {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.lheads {
+    font-size: 30px;
+    font-weight: 300;
+    margin: 5px;
+}
+
+.lhpar {
+    width: 630px;
+    height: 20px;
+    margin: 3px;
+    background-color: #2b3544;
+    font-weight: bolder;
+    font-size: 16px;
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lsl {
+    width: 200px;
+    height: auto;
+    border: 2px solid #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+.limage {
+    background-color: #404f68;
+    width: 180px;
+    height: 180px;
+    border-radius: 10px;
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bolder;
+}
+
+.lsname {
+    background-color: #2b3544;
+    width: 180px;
+    height: 20px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: whitesmoke;
+    font-weight: bolder;
+}
+
+.lprice {
+    background-color: #2b3544;
+    width: 180px;
+    height: 20px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: whitesmoke;
+    font-weight: bolder;
+}
+
+.lcta {
+    width: 900px;
+    height: auto;
+    background-color: #424640;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.lhcta {
+    font-size: 40px;
+    font-weight: 400;
+    color: whitesmoke;
+    margin: 9px;
+}
+
+.lmcta {
+    font-size: 30px;
+    font-weight: 200;
+    color: whitesmoke;
+    margin: 3px;
+}
+
+.lnumber {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.licon {
+    width: 60px;
+    height: 50px;
+    background-color: #fafaf7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px 0 0 20px;
+} 
+
+.ln {
+    width: 280px;
+    height: 50px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fafaf7;
+    border-radius: 0 20px 20px 0;
+    font-size: 20px;
+    font-weight: bolder; 
+}
+
+.lsocials {
+    width: 900px;
+    height: auto;
+    background-color: #5f635c;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.ice {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.sicon img {
+    width: 80px;
+    height: 80px;
+    margin: 10px auto;
+    border-radius: 50%;
+}
+
+.hsocials {
+    font-size: 40px;
+    font-weight: bolder;
+    margin: 5px;
+}
+
+.lfooter {
+    width: 900px;
+    height: 100px;
+    background-color: #8f858a;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.lfhead {
+    font-size: 30px;
+    font-weight: 300;
+    margin: 5px;
+}
+
+.lfi {
+    font-size: 20px;
+    font-weight: bolder;
+    margin: 3px;
+}
+
+.lfcopy {
+    font-size: 20px;
+    font-weight: bolder;
+    margin: 3px;
+}
