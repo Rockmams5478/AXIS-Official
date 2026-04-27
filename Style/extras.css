@@ -1,3 +1,8 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
 .news {
     width: 100%;
     height: 50px;
@@ -139,7 +144,7 @@
 
     }
 
-    .image {
+    .image img {
         width: 135px;
         height: 135px;
     }
@@ -155,6 +160,14 @@
 
     .select {
         width: 100px;
+    }
+
+    .addbtn {
+        width: 130px;
+    }
+
+    .addbtn:hover {
+        width: 135px
     }
 
 }
